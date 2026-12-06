@@ -2,7 +2,7 @@
 
 > **Warning:** This project is a prototype and is not ready for production use. Test your backups and restores before relying on it for important data.
 
-Dwmc Backup is a Deno command-line tool for creating compressed incremental filesystem backups and restoring a selected backup point. It uses GNU tar snapshot metadata to store only changes after the first backup.
+Dwmc Backup is a Deno command-line tool for creating compressed incremental filesystem backups and restoring a selected backup point. The first backup is full; each later backup uses GNU tar snapshot metadata to store changes since the previous backup.
 
 ## Usage
 
